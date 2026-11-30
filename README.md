@@ -2,7 +2,7 @@
 
 # Gabriel Fernandes Pitta
 
-Técnico em Informática · Escola Técnica Estadual Monteiro Lobato (CIMOL) · Taquara/RS
+Técnico em Informática · Escola Técnica Estadual Monteiro Lobato (CIMOL)
 
 Apps mobile com **Flutter** e sistemas web com **React** e **Node.js**, do banco de dados à tela.
 
