@@ -2,15 +2,13 @@
 
 # Gabriel Fernandes Pitta
 
-Técnico em Informática · Escola Técnica Estadual Monteiro Lobato (CIMOL)
+Técnico em Informática - Escola Técnica Estadual Monteiro Lobato (CIMOL)
 
-Apps mobile com **Flutter** e sistemas web com **React** e **Node.js**, do banco de dados à tela.
+Desenvolvedor fullstack, transformando ideias em produtos reais, ouvindo quem vai usar antes de escrever a primeira linha de código.
 
 </div>
 
-<br>
-
-<h3 align="center">🛠️ Tecnologias</h3>
+<h3 align="center">Tecnologias</h3>
 
 <p align="center">
   <sub><b>LINGUAGENS</b></sub><br>
@@ -18,7 +16,7 @@ Apps mobile com **Flutter** e sistemas web com **React** e **Node.js**, do banco
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
 </p>
@@ -44,17 +42,15 @@ Apps mobile com **Flutter** e sistemas web com **React** e **Node.js**, do banco
 
 <p align="center">
   <sub><b>TESTES E FERRAMENTAS</b></sub><br>
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest">
   <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=69D3A7" alt="Cypress">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
 </p>
 
-<br>
-
-<h3 align="center">🚀 Projetos em destaque</h3>
+<h3 align="center">Projetos em destaque</h3>
 
 <table>
   <tr>
